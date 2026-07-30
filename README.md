@@ -26,10 +26,10 @@ Create a `.env.local` file in the root directory:
 
 ```env
 # Supabase Configuration
-NEXT_PUBLIC_SUPABASE_URL=https://cthogxccsurvzyodtmyf.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_7E7-iXpupSuIDWMvs00gnQ_8k06HX7M
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_7E7-iXpupSuIDWMvs00gnQ_8k06HX7M
-SUPABASE_SERVICE_ROLE_KEY=your-service-role-key-here
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url_here
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key_here
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
 ```
 
 ### 3. Supabase Database Migration (SQL)
